@@ -11,7 +11,6 @@
 [ext_resource type="PackedScene" uid="uid://b0f1hnktpw5k8" path="res://ui/ui_label.tscn" id="5_keeci"]
 [ext_resource type="Script" uid="uid://cn2k8r20yglip" path="res://script/history/history_level_list.gd" id="6_1g7ts"]
 [ext_resource type="PackedScene" uid="uid://d2rufjgoofc74" path="res://ui/list/history_level_info.tscn" id="7_5mpa1"]
-[ext_resource type="Theme" uid="uid://bpkayogffk0um" path="res://ui/theme/theme_yellow_top.tres" id="7_e4wvr"]
 [ext_resource type="PackedScene" uid="uid://dblna8s3hifnj" path="res://ui/control_visibie_set.tscn" id="8_or7ga"]
 [ext_resource type="PackedScene" uid="uid://8us2l8ew1hg0" path="res://ui/list/history_file_date_line.tscn" id="11_mh56w"]
 [ext_resource type="Script" uid="uid://dtcng3unv4hog" path="res://script/history/open_level_folder_button.gd" id="12_2phut"]
@@ -68,7 +67,6 @@ metadata/_edit_lock_ = true
 
 [node name="UiPanel" parent="GameRoomSize/UiMarginContainer" unique_id=1563157272 instance=ExtResource("5_3qbwd")]
 layout_mode = 2
-theme = ExtResource("7_e4wvr")
 
 [node name="UiMarginContainer" parent="GameRoomSize/UiMarginContainer" unique_id=1989469613 instance=ExtResource("3_1d24y")]
 layout_mode = 2

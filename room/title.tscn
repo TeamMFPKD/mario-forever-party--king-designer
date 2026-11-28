@@ -631,7 +631,6 @@ theme_override_constants/margin_bottom = 32
 
 [node name="BasicPanel" parent="GameRoomSize/Options" unique_id=1051373583 instance=ExtResource("4_i3lsm")]
 layout_mode = 2
-theme = ExtResource("60_yellow")
 
 [node name="ControlVisibieSet" parent="GameRoomSize/Options/BasicPanel" unique_id=1623395007 instance=ExtResource("9_ty11l")]
 
@@ -946,7 +945,6 @@ pressed_sound = ExtResource("100_back_snd")
 [node name="ControlsPanel" parent="GameRoomSize/Options" unique_id=2000237551 instance=ExtResource("4_i3lsm")]
 visible = false
 layout_mode = 2
-theme = ExtResource("60_yellow")
 
 [node name="ControlVisibieSet" parent="GameRoomSize/Options/ControlsPanel" unique_id=1864099051 instance=ExtResource("9_ty11l")]
 
