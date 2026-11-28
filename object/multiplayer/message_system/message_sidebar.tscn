@@ -113,6 +113,7 @@ size_flags_vertical = 8
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 25
+avoid_target_path = NodePath("../../../../..")
 
 [node name="StrLimit" type="Node" parent="Control/HBoxContainer/UiPanel/UiMarginContainer/VBoxContainer/HBoxContainer/MsgLineEdit" unique_id=660999147]
 script = ExtResource("7_x1bxs")

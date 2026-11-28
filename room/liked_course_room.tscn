@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://boi7abyxcv36r" path="res://ui/list/liked_course_info.tscn" id="5_7vfps"]
 [ext_resource type="PackedScene" uid="uid://c5awjxvmcmx7j" path="res://ui/ui_panel.tscn" id="5_eahqk"]
 [ext_resource type="PackedScene" uid="uid://b0f1hnktpw5k8" path="res://ui/ui_label.tscn" id="6_deglc"]
+[ext_resource type="Theme" uid="uid://bpkayogffk0um" path="res://ui/theme/theme_yellow_top.tres" id="7_f3u3g"]
 [ext_resource type="PackedScene" uid="uid://dblna8s3hifnj" path="res://ui/control_visibie_set.tscn" id="8_c1gew"]
 [ext_resource type="Script" uid="uid://cjr4pmd6jrl52" path="res://script/history/liked_courses/liked_courses_list.gd" id="8_deglc"]
 [ext_resource type="PackedScene" uid="uid://dvu45nym5l6oi" path="res://ui/ui_button.tscn" id="12_c1gew"]
@@ -66,6 +67,7 @@ theme_override_constants/margin_bottom = 128
 
 [node name="UiPanel" parent="GameRoomSize/UiMarginContainer" unique_id=1563157272 instance=ExtResource("5_eahqk")]
 layout_mode = 2
+theme = ExtResource("7_f3u3g")
 
 [node name="UiMarginContainer" parent="GameRoomSize/UiMarginContainer" unique_id=471310691 instance=ExtResource("4_hfxq8")]
 layout_mode = 2
@@ -167,7 +169,6 @@ bus = &"Music"
 [node name="MobileControlManager" parent="." unique_id=666185208 instance=ExtResource("15_716tq")]
 show_mode = 0
 
-[connection signal="all_files_loaded" from="GameRoomSize/UiMarginContainer/UiMarginContainer/VBoxContainer/ScrollContainer/LikedCoursesList/LoadLikedCourses" to="GameRoomSize/UiMarginContainer/UiMarginContainer/LoadingLabel/ControlVisibieSet" method="_set_invisible"]
 [connection signal="pressed" from="GameRoomSize/Back/HBoxContainer/HistoryButton" to="JumpToSceneHistory" method="jump_to_scene" flags=3]
 [connection signal="pressed" from="GameRoomSize/Back/HBoxContainer/ToTitleButton" to="JumpToScene" method="jump_to_scene" flags=3]
 [connection signal="finished" from="HistoryRoomBGM" to="HistoryRoomBGM" method="play"]

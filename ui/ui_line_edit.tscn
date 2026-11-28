@@ -10,3 +10,6 @@ theme = ExtResource("1_vrovx")
 theme_override_font_sizes/font_size = 32
 script = ExtResource("2_wmmsu")
 metadata/_custom_type_script = "uid://dm2c7lgsrgxw0"
+
+[node name="KeyboardPoll" type="Timer" parent="."]
+wait_time = 0.1

@@ -1,4 +1,4 @@
-[gd_scene load_steps=2 format=3 uid="uid://de64xnukpa0re"]
+[gd_scene format=3 uid="uid://de64xnukpa0re"]
 
 [ext_resource type="Script" uid="uid://cfo8ff51k0nv3" path="res://script/edit/game_room_size.gd" id="1_k6bla"]
 [ext_resource type="Texture2D" uid="uid://b83oppyc4w8v0" path="res://sprite/psc.png" id="1_tkg4x"]
@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://b0f1hnktpw5k8" path="res://ui/ui_label.tscn" id="5_keeci"]
 [ext_resource type="Script" uid="uid://cn2k8r20yglip" path="res://script/history/history_level_list.gd" id="6_1g7ts"]
 [ext_resource type="PackedScene" uid="uid://d2rufjgoofc74" path="res://ui/list/history_level_info.tscn" id="7_5mpa1"]
+[ext_resource type="Theme" uid="uid://bpkayogffk0um" path="res://ui/theme/theme_yellow_top.tres" id="7_e4wvr"]
 [ext_resource type="PackedScene" uid="uid://dblna8s3hifnj" path="res://ui/control_visibie_set.tscn" id="8_or7ga"]
 [ext_resource type="PackedScene" uid="uid://8us2l8ew1hg0" path="res://ui/list/history_file_date_line.tscn" id="11_mh56w"]
 [ext_resource type="Script" uid="uid://dtcng3unv4hog" path="res://script/history/open_level_folder_button.gd" id="12_2phut"]
@@ -67,6 +68,7 @@ metadata/_edit_lock_ = true
 
 [node name="UiPanel" parent="GameRoomSize/UiMarginContainer" unique_id=1563157272 instance=ExtResource("5_3qbwd")]
 layout_mode = 2
+theme = ExtResource("7_e4wvr")
 
 [node name="UiMarginContainer" parent="GameRoomSize/UiMarginContainer" unique_id=1989469613 instance=ExtResource("3_1d24y")]
 layout_mode = 2
@@ -105,9 +107,9 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("6_1g7ts")
 level_list_line_scene = ExtResource("7_5mpa1")
+history_file_date_line_scene = ExtResource("11_mh56w")
 scroll_container = NodePath("..")
 no_file_hint_label = NodePath("../../../LoadingLabel")
-history_file_date_line_scene = ExtResource("11_mh56w")
 
 [node name="Back" parent="GameRoomSize" unique_id=1688126696 instance=ExtResource("3_1d24y")]
 layout_mode = 1
@@ -137,23 +139,23 @@ layout_mode = 2
 size_flags_horizontal = 7
 text = "打开关卡目录"
 script = ExtResource("12_2phut")
-
 metadata/gamepad_focus = true
+
 [node name="LikedCourseButton" parent="GameRoomSize/Back/HBoxContainer" unique_id=1887453095 instance=ExtResource("5_1x7xw")]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 size_flags_horizontal = 7
 text = "喜欢的关卡"
-
 metadata/gamepad_focus = true
+
 [node name="ToTitleButton" parent="GameRoomSize/Back/HBoxContainer" unique_id=469456600 instance=ExtResource("5_1x7xw")]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 size_flags_horizontal = 7
 text = "返回标题画面"
 pressed_sound = ExtResource("15_back_snd")
-
 metadata/gamepad_focus = true
+
 [node name="LevelImportExport" parent="GameRoomSize" unique_id=1195559321 instance=ExtResource("14_guxlu")]
 layout_mode = 1
 
@@ -165,7 +167,6 @@ bus = &"Music"
 [node name="MobileControlManager" parent="." unique_id=666185208 instance=ExtResource("14_ixr3s")]
 show_mode = 0
 
-[connection signal="all_files_loaded" from="GameRoomSize/UiMarginContainer/UiMarginContainer/VBoxContainer/ScrollContainer/HistoryLevelList" to="GameRoomSize/UiMarginContainer/UiMarginContainer/LoadingLabel/ControlVisibieSet" method="_set_invisible"]
 [connection signal="pressed" from="GameRoomSize/Back/HBoxContainer/LikedCourseButton" to="JumpToSceneLikedCourses" method="jump_to_scene" flags=3]
 [connection signal="pressed" from="GameRoomSize/Back/HBoxContainer/ToTitleButton" to="JumpToScene" method="jump_to_scene"]
 [connection signal="finished" from="HistoryRoomBGM" to="HistoryRoomBGM" method="play"]

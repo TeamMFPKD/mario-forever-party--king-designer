@@ -42,7 +42,7 @@
 [ext_resource type="PackedScene" path="res://object/multiplayer/avatar/avatar_selector.tscn" id="41_avatar"]
 [ext_resource type="Script" uid="uid://bfuqiopjih0j2" path="res://script/option/input_map_reset_button.gd" id="42_reset"]
 [ext_resource type="Script" uid="uid://bu318c40ey0n7" path="res://script/option/history_ghost_toggle.gd" id="43_ghost"]
-[ext_resource type="Script" path="res://script/title/fit_content_panel.gd" id="44_fit"]
+[ext_resource type="Script" uid="uid://tdilwtmmnwss" path="res://script/title/fit_content_panel.gd" id="44_fit"]
 [ext_resource type="AudioStream" uid="uid://bksmm8turgobu" path="res://sound/bgm/title/ktkm-smm_title_screen.ogg" id="47_emdk1"]
 [ext_resource type="PackedScene" path="res://ui/title/pipe_menu.tscn" id="50_pipe_menu"]
 [ext_resource type="Theme" uid="uid://bpkayogffk0um" path="res://ui/theme/theme_yellow_top.tres" id="60_yellow"]
@@ -51,6 +51,12 @@
 [ext_resource type="Script" uid="uid://bnhjf5ib2iqyl" path="res://script/title/title_page_manager.gd" id="70_pagemgr"]
 [ext_resource type="Script" uid="uid://dre81e0pua38y" path="res://script/multiplayer/ui/title_net_bridge.gd" id="99_bridge"]
 [ext_resource type="AudioStream" uid="uid://bc65vv7kboliu" path="res://sound/ui/ui_decide.wav" id="100_back_snd"]
+
+[sub_resource type="StyleBoxEmpty" id="SBE_staff_content_pad"]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 15.0
 
 [sub_resource type="StyleBoxEmpty" id="SBE_notice_buttons"]
 
@@ -287,6 +293,7 @@ vertical_alignment = 1
 layout_mode = 2
 theme = ExtResource("60_yellow")
 text = "5555"
+avoid_target_path = NodePath("../../../..")
 
 [node name="UiLabel2" parent="GameRoomSize/HostPage/MfpkdPanel/UiMarginContainer/VBoxContainer" unique_id=1760568754 instance=ExtResource("5_qon3s")]
 layout_mode = 2
@@ -299,6 +306,7 @@ vertical_alignment = 1
 layout_mode = 2
 theme = ExtResource("60_yellow")
 text = "Mario"
+avoid_target_path = NodePath("../../../..")
 
 [node name="UiLabel3" parent="GameRoomSize/HostPage/MfpkdPanel/UiMarginContainer/VBoxContainer" unique_id=1249000011 instance=ExtResource("5_qon3s")]
 layout_mode = 2
@@ -393,6 +401,7 @@ vertical_alignment = 1
 layout_mode = 2
 theme = ExtResource("60_yellow")
 text = "localhost"
+avoid_target_path = NodePath("../../../..")
 
 [node name="UiLabel2" parent="GameRoomSize/JoinPage/MfpkdPanel/UiMarginContainer/VBoxContainer" unique_id=1198388662 instance=ExtResource("5_qon3s")]
 layout_mode = 2
@@ -405,6 +414,7 @@ vertical_alignment = 1
 layout_mode = 2
 theme = ExtResource("60_yellow")
 text = "5555"
+avoid_target_path = NodePath("../../../..")
 
 [node name="UiLabel3" parent="GameRoomSize/JoinPage/MfpkdPanel/UiMarginContainer/VBoxContainer" unique_id=676152860 instance=ExtResource("5_qon3s")]
 layout_mode = 2
@@ -417,6 +427,7 @@ vertical_alignment = 1
 layout_mode = 2
 theme = ExtResource("60_yellow")
 text = "Luigi"
+avoid_target_path = NodePath("../../../..")
 
 [node name="UiLabel4" parent="GameRoomSize/JoinPage/MfpkdPanel/UiMarginContainer/VBoxContainer" unique_id=1249000013 instance=ExtResource("5_qon3s")]
 layout_mode = 2
@@ -620,6 +631,7 @@ theme_override_constants/margin_bottom = 32
 
 [node name="BasicPanel" parent="GameRoomSize/Options" unique_id=1051373583 instance=ExtResource("4_i3lsm")]
 layout_mode = 2
+theme = ExtResource("60_yellow")
 
 [node name="ControlVisibieSet" parent="GameRoomSize/Options/BasicPanel" unique_id=1623395007 instance=ExtResource("9_ty11l")]
 
@@ -812,9 +824,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="ScrollContainer" type="ScrollContainer" parent="GameRoomSize/Options/BasicPanel/Staff/VBoxContainer" unique_id=1122033076]
+custom_minimum_size = Vector2(0, 688)
 layout_mode = 2
 size_flags_horizontal = 9
-size_flags_vertical = 3
 
 [node name="StaffContentLabel" parent="GameRoomSize/Options/BasicPanel/Staff/VBoxContainer/ScrollContainer" unique_id=1267255343 instance=ExtResource("5_qon3s")]
 auto_translate_mode = 2
@@ -823,6 +835,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("SBE_staff_content_pad")
 text = "- Producer:
 绿色的糖果 (Green Sweet)
 
@@ -854,16 +867,16 @@ Super Mario Maker 2 Font by Nintendo, ripped by 季小麦 (JXMai)
 - Mobile Platform Support
 绿色的糖果 (Green Sweet)
 mircey
-这个人不姓苏
+白糖突然想到
 
 - Supporters
 fresh★LAKE
-这个人不姓苏
+白糖突然想到
 
 - Beta Testers:
 绿色的糖果 (Green Sweet)
 fresh★LAKE
-这个人不姓苏
+白糖突然想到
 CreepTNT
 鲈
 WSW
@@ -933,6 +946,7 @@ pressed_sound = ExtResource("100_back_snd")
 [node name="ControlsPanel" parent="GameRoomSize/Options" unique_id=2000237551 instance=ExtResource("4_i3lsm")]
 visible = false
 layout_mode = 2
+theme = ExtResource("60_yellow")
 
 [node name="ControlVisibieSet" parent="GameRoomSize/Options/ControlsPanel" unique_id=1864099051 instance=ExtResource("9_ty11l")]
 
@@ -1431,7 +1445,6 @@ show_mode = 0
 [connection signal="pressed" from="GameRoomSize/Options/BasicPanel/BasicSettings/VBoxContainer/Controls/ControlsButton" to="GameRoomSize/Options/ControlsPanel/ControlVisibieSet" method="_set_visible"]
 [connection signal="pressed" from="GameRoomSize/Options/BasicPanel/BasicSettings/VBoxContainer/Controls/ControlsButtonMobile" to="GameRoomSize/Options/BasicPanel/ControlVisibieSet" method="_set_invisible"]
 [connection signal="pressed" from="GameRoomSize/Options/BasicPanel/BasicSettings/VBoxContainer/Controls/ControlsButtonMobile" to="GameRoomSize/Options/ControlsPanelMobile/ControlVisibieSet" method="_set_visible"]
-[connection signal="mobile_platform_invisible" from="GameRoomSize/Options/BasicPanel/BasicSettings/VBoxContainer/Resolution/ResolutionButton" to="GameRoomSize/Options/BasicPanel/BasicSettings/VBoxContainer/Resolution/ControlVisibieSet" method="_set_invisible"]
 [connection signal="pressed" from="GameRoomSize/Options/BasicPanel/Back/HBoxContainer/StaffButton" to="GameRoomSize/Options/BasicPanel/BasicSettings/ControlVisibieSet" method="_set_invisible"]
 [connection signal="pressed" from="GameRoomSize/Options/BasicPanel/Back/HBoxContainer/StaffButton" to="GameRoomSize/Options/BasicPanel/Staff/ControlVisibieSet" method="_set_visible"]
 [connection signal="pressed" from="GameRoomSize/Options/BasicPanel/Back/HBoxContainer/StaffButton" to="GameRoomSize/Options/BasicPanel/Back/HBoxContainer/StaffButton/ControlVisibieSet" method="_set_invisible"]
@@ -1461,11 +1474,11 @@ show_mode = 0
 [editable path="GameRoomSize/Options/ControlsPanel/InputMapSet/VBoxContainer/InputMapSet/VBoxContainer2/Down"]
 [editable path="GameRoomSize/Options/ControlsPanel/InputMapSet/VBoxContainer/InputMapSet/VBoxContainer2/Left"]
 [editable path="GameRoomSize/Options/ControlsPanel/InputMapSet/VBoxContainer/InputMapSet/VBoxContainer2/Right"]
+[editable path="GameRoomSize/Options/ControlsPanel/InputMapSet/VBoxContainer/InputMapSet/VBoxContainer2/QuickMessage"]
 [editable path="GameRoomSize/Options/ControlsPanel/InputMapSet/VBoxContainer/InputMapSet/VBoxContainer/Jump"]
 [editable path="GameRoomSize/Options/ControlsPanel/InputMapSet/VBoxContainer/InputMapSet/VBoxContainer/Shoot"]
 [editable path="GameRoomSize/Options/ControlsPanel/InputMapSet/VBoxContainer/InputMapSet/VBoxContainer/Restart"]
 [editable path="GameRoomSize/Options/ControlsPanel/InputMapSet/VBoxContainer/InputMapSet/VBoxContainer/Photo"]
-[editable path="GameRoomSize/Options/ControlsPanel/InputMapSet/VBoxContainer/InputMapSet/VBoxContainer2/QuickMessage"]
 [editable path="GameRoomSize/Options/ControlsPanel/InputMapSet/VBoxContainer/InputMapSet/VBoxContainer/Pause"]
 [editable path="GameRoomSize/Options/ControlsPanel/CursorCameraSet/VBoxContainer/Sets/CursorGroup/CursorUp"]
 [editable path="GameRoomSize/Options/ControlsPanel/CursorCameraSet/VBoxContainer/Sets/CursorGroup/CursorDown"]

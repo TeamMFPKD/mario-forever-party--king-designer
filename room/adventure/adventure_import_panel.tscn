@@ -88,6 +88,7 @@ custom_minimum_size = Vector2(0, 64)
 layout_mode = 2
 placeholder_text = "MFMP-RAID-1:..."
 caret_blink = true
+avoid_target_path = NodePath("../../..")
 
 [node name="Buttons" type="HBoxContainer" parent="Panel/Margin/VBox"]
 layout_mode = 2
