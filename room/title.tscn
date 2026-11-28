@@ -519,14 +519,23 @@ layout_mode = 2
 size_flags_vertical = 3
 theme = ExtResource("60_yellow")
 
-[node name="PlayerList" type="VBoxContainer" parent="GameRoomSize/PlayerPage/UiPanel/UiMarginContainer/VBoxContainer/ScrollContainer" unique_id=1921585503]
+[node name="ListMargin" type="MarginContainer" parent="GameRoomSize/PlayerPage/UiPanel/UiMarginContainer/VBoxContainer/ScrollContainer" unique_id=1251169789]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="PlayerList" type="VBoxContainer" parent="GameRoomSize/PlayerPage/UiPanel/UiMarginContainer/VBoxContainer/ScrollContainer/ListMargin" unique_id=1921585503]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("60_yellow")
 script = ExtResource("14_wpraw")
 player_list_scene = ExtResource("14_w38mm")
+path_to_ready_sound_node = NodePath("../../ReadySound")
 
-[node name="TestPlayerListLine" parent="GameRoomSize/PlayerPage/UiPanel/UiMarginContainer/VBoxContainer/ScrollContainer/PlayerList" unique_id=723223620 instance=ExtResource("14_w38mm")]
+[node name="TestPlayerListLine" parent="GameRoomSize/PlayerPage/UiPanel/UiMarginContainer/VBoxContainer/ScrollContainer/ListMargin/PlayerList" unique_id=723223620 instance=ExtResource("14_w38mm")]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 theme = ExtResource("60_yellow")
