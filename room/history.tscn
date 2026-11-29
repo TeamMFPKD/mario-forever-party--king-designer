@@ -165,6 +165,7 @@ bus = &"Music"
 [node name="MobileControlManager" parent="." unique_id=666185208 instance=ExtResource("14_ixr3s")]
 show_mode = 0
 
+[connection signal="all_files_loaded" from="GameRoomSize/UiMarginContainer/UiMarginContainer/VBoxContainer/ScrollContainer/HistoryLevelList" to="GameRoomSize/UiMarginContainer/UiMarginContainer/LoadingLabel/ControlVisibieSet" method="_set_invisible"]
 [connection signal="pressed" from="GameRoomSize/Back/HBoxContainer/LikedCourseButton" to="JumpToSceneLikedCourses" method="jump_to_scene" flags=3]
 [connection signal="pressed" from="GameRoomSize/Back/HBoxContainer/ToTitleButton" to="JumpToScene" method="jump_to_scene"]
 [connection signal="finished" from="HistoryRoomBGM" to="HistoryRoomBGM" method="play"]
